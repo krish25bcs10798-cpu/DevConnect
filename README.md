@@ -91,3 +91,4 @@ Spring Boot REST API for the **DevConnect** Developer and Project modules (`com.
 ### Incomplete
 
 Live PostgreSQL restart persistence is not confirmed on this machine. PostgreSQL is installed, but neither `devconnect_a` nor `postgres` accepted the starter password. Put the real password in gitignored `src/main/resources/application-local.properties` (or `DB_PASSWORD`), start the app, run the Postman collection, restart the app, and GET the same developer and project ids. The GitHub submission repository and the course form are also still outstanding: this folder is not a git repository.
+# DevConnect
