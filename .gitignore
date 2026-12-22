@@ -40,3 +40,5 @@ src/main/resources/application-local.properties
 src/main/resources/application-local.properties
 node_modules/
 .env
+node_modules/
+.env
